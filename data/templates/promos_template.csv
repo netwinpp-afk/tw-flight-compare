@@ -1,0 +1,3 @@
+id,name,category,applicableProviders,discountType,discountValue,minSpend,maxDiscount,code,description,sourceUrl
+promo-gs001,示範：週末限定台灣出發機票折 400（易遊網）,promo_code,eztravel,fixed,400,6000,400,WKND400,"透過 Google Sheets 自動同步之自訂折扣碼範例，單筆滿 NT$6,000 現折 NT$400。",https://flight.eztravel.com.tw/
+promo-gs002,示範：指定旅遊聯名卡全站 2.5% 回饋（上限 1200）,credit_card,all,percent,2.5,0,1200,,透過 Google Sheets 自動同步之信用卡回饋規則範例，可填入多間旅行社如 eztravel|liontravel。,https://www.liontravel.com/

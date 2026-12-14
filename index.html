@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>旅伴機票手帳｜台灣四大機場出發・全球直航機票比價（零費用純前端）</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Site Header -->
+    <header class="site-header">
+      <div class="brand-lockup">
+        <div class="brand-logo" id="brandLogo" aria-hidden="true"></div>
+        <div>
+          <h1 class="brand-title">旅伴機票手帳</h1>
+          <p class="brand-subtitle">台灣四大機場直飛・全球 81 航點（含日本 31 機場）× 五大旅行社比價</p>
+        </div>
+      </div>
+      <div class="header-badges">
+        <span class="meta-pill meta-pill--mint">✦ 100% 直飛免轉・零費用純前端</span>
+        <span class="meta-pill meta-pill--sky" id="headerVerifiedBadge">票價查核：2026-12-07</span>
+        <button type="button" class="sketch-btn sketch-btn--accent sketch-btn--sm" id="exportHtmlBtn" title="下載可離線開啟、也可直接上傳 Netlify Drop 的單一獨立網頁檔">📤 匯出離線網頁</button>
+        <button type="button" class="sketch-btn sketch-btn--ghost sketch-btn--sm" id="copyShareLinkBtn" title="複製目前出發地、航點與篩選條件的分享網址">🔗 複製篩選連結</button>
+      </div>
+    </header>
+
+    <!-- Cartoon Hand-Drawn Hero Banner -->
+    <section class="hero-banner" aria-label="主視覺橫幅">
+      <div class="airmail-stripe" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="hero-kicker">✈️ 桃園・松山・台中・高雄出發 100% 直飛航點</span>
+          <h2 class="hero-heading">一次掌握<span class="highlight-underline">華航／長榮／星宇／虎航／樂桃</span>全球直航最低價</h2>
+          <p class="hero-desc">嚴選台灣出發真正不中停直飛航點（涵蓋日韓、東南亞、歐美與紐澳中東），串聯航空官網與五大旅行社報價，支援廉航 20kg 托運切換與信用卡試算。</p>
+        </div>
+        <div class="hero-art" id="heroArt"></div>
+      </div>
+    </section>
+
+    <!-- Main View Navigation Tabs -->
+    <nav class="tab-bar" role="tablist" aria-label="主要功能頁籤">
+      <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="flights" id="tabBtnFlights">
+        🎫 直飛航點比價 <span class="tab-count" id="tabCountFlights">0</span>
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="deals" id="tabBtnDeals">
+        🏷️ 旅行社特價＆清倉情報 <span class="tab-count" id="tabCountDeals">0</span>
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="favorites" id="tabBtnFavorites">
+        ❤️ 我的收藏清單 <span class="tab-count" id="tabCountFavorites">0</span>
+      </button>
+    </nav>
+
+    <main>
+      <!-- ==================== VIEW 1: FLIGHT COMPARISON ==================== -->
+      <div id="viewFlights" role="tabpanel" aria-labelledby="tabBtnFlights">
+        <!-- Search Card -->
+        <section class="search-card" aria-label="航班搜尋條件">
+          <div class="search-top-row">
+            <div class="trip-type-group" role="group" aria-label="行程類型">
+              <button type="button" class="trip-type-btn is-active" data-trip-type="roundtrip">來回</button>
+              <button type="button" class="trip-type-btn" data-trip-type="oneway">單程</button>
+            </div>
+            <div class="origin-quick-pills" id="originQuickPills" role="group" aria-label="台灣出發機場快選"></div>
+          </div>
+
+          <form class="search-grid" id="searchForm">
+            <div class="field-group">
+              <label class="field-label" for="originSelect">🛫 台灣出發機場</label>
+              <select class="sketch-select" id="originSelect" name="origin"></select>
+            </div>
+
+            <div class="route-arrow-badge" aria-hidden="true" title="僅收錄不中停直飛航線">✈ 直飛</div>
+
+            <div class="field-group">
+              <label class="field-label" for="destSelect">🛬 直飛目的地航點</label>
+              <select class="sketch-select" id="destSelect" name="destination"></select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="departDateInput">📅 出發日期</label>
+              <input type="date" class="sketch-input" id="departDateInput" name="departDate" value="2027-01-15">
+            </div>
+
+            <div class="field-group" id="returnDateGroup">
+              <label class="field-label" for="returnDateInput">📅 回程日期</label>
+              <input type="date" class="sketch-input" id="returnDateInput" name="returnDate" value="2027-01-20">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="passengersSelect">🧳 旅客人數</label>
+              <select class="sketch-select" id="passengersSelect" name="passengers">
+                <option value="1">1 位旅客</option>
+                <option value="2">2 位旅客</option>
+                <option value="3">3 位旅客</option>
+                <option value="4">4 位旅客</option>
+                <option value="5">5 位旅客</option>
+                <option value="6">6 位旅客</option>
+              </select>
+            </div>
+
+            <div class="search-submit-wrap">
+              <button type="submit" class="sketch-btn sketch-btn--primary" id="searchSubmitBtn">🔍 搜尋直飛</button>
+            </div>
+          </form>
+
+          <!-- Interactive Direct Destination Explorer & Flagship Airline Quick-Select -->
+          <div class="dest-explorer" id="destExplorer" aria-label="直飛航點地圖速覽">
+            <div class="dest-explorer-top">
+              <div class="region-tabs" id="regionTabs" role="group" aria-label="依地區篩選航點"></div>
+              <div class="dest-search-wrap">
+                <input
+                  type="search"
+                  class="sketch-input dest-search-input"
+                  id="destSearchInput"
+                  placeholder="🔍 搜尋直飛城市、分區或代碼（如：石垣島、下地島、青森、富山、北陸）"
+                  aria-label="搜尋直飛城市或機場代碼"
+                  autocomplete="off"
+                >
+              </div>
+            </div>
+
+            <div class="subregion-tabs is-hidden" id="japanSubRegionTabs" role="group" aria-label="日本九大分區篩選"></div>
+
+            <div class="dest-bubble-grid" id="destBubbleGrid" aria-label="可直飛目的地航點列表"></div>
+
+            <div class="airline-quick-row" id="airlineQuickPills" role="group" aria-label="主力熱門航空直飛快選"></div>
+          </div>
+        </section>
+
+        <!-- Interactive 7-Day Price Calendar Strip -->
+        <section class="date-strip-section" id="dateStripSection" aria-label="彈性出發日期最低價">
+          <div class="section-heading-row">
+            <h3 class="section-title" id="dateStripTitle">📌 彈性出發日期最低價便利貼</h3>
+            <span class="section-hint" id="dateStripHint">點選便利貼切換出發日，綠色標籤為該週最省日</span>
+          </div>
+          <div class="date-strip" id="dateStrip" role="list"></div>
+        </section>
+
+        <!-- Discount & Credit Card Calculator Bar -->
+        <section class="promo-bar" aria-label="旅行社優惠與信用卡試算">
+          <div class="promo-bar-header">
+            <h3 class="promo-bar-title">💳 旅行社優惠＆信用卡即時試算</h3>
+            <button type="button" class="sketch-btn sketch-btn--ghost sketch-btn--sm is-hidden" id="clearPromoBtn">清除已選優惠 ✕</button>
+          </div>
+          <div class="promo-bar-body">
+            <div class="promo-chips" id="promoChips"></div>
+            <form class="promo-code-group" id="promoCodeForm">
+              <input type="text" class="sketch-input" id="promoCodeInput" placeholder="輸入折扣碼（如 WEDFLY300、DBSFLY900）" aria-label="手動輸入折扣碼" autocomplete="off">
+              <button type="submit" class="sketch-btn sketch-btn--accent sketch-btn--sm">套用碼</button>
+            </form>
+          </div>
+          <div class="promo-feedback is-hidden" id="promoFeedback" role="status"></div>
+        </section>
+
+        <!-- Mobile Filter Bar -->
+        <div class="mobile-filter-bar">
+          <button type="button" class="sketch-btn sketch-btn--secondary sketch-btn--sm" id="mobileFilterToggle" aria-expanded="false" aria-controls="filterSidebar">
+            🎛️ 篩選條件＆行李切換
+          </button>
+          <span class="section-hint" id="mobileFilterSummary"></span>
+        </div>
+
+        <!-- Main 2-Column Workspace -->
+        <div class="main-grid">
+          <!-- Sidebar Filters -->
+          <aside class="filter-sidebar" id="filterSidebar" aria-label="航班篩選器">
+            <div class="filter-header">
+              <h3 class="filter-header-title">🎛️ 篩選與加購</h3>
+              <button type="button" class="sketch-btn sketch-btn--ghost sketch-btn--sm filter-close-btn" id="filterCloseBtn">收合 ✕</button>
+            </div>
+
+            <!-- Checked Baggage Switch -->
+            <div class="baggage-toggle-card">
+              <div class="baggage-toggle-info">
+                <span id="baggageToggleIcon" aria-hidden="true"></span>
+                <div>
+                  <span class="baggage-toggle-title">含托運行李總價</span>
+                  <span class="baggage-toggle-sub">自動加計廉航 20kg 托運並重排</span>
+                </div>
+              </div>
+              <label class="sketch-switch">
+                <input type="checkbox" id="includeBaggageToggle" aria-label="切換含托運行李總價">
+                <span class="sketch-switch-track"></span>
+              </label>
+            </div>
+
+            <!-- Airline Type Filter (Direct Only) -->
+            <div class="filter-group">
+              <h4 class="filter-group-title">
+                <span>航空類型</span>
+                <span class="direct-only-mini">✈️ 僅列直飛</span>
+              </h4>
+              <div class="filter-pill-row" id="airlineTypeFilterGroup">
+                <button type="button" class="filter-chip is-active" data-airline-type="all">全部直飛</button>
+                <button type="button" class="filter-chip" data-airline-type="traditional">傳統航空</button>
+                <button type="button" class="filter-chip" data-airline-type="lcc">廉價航空</button>
+              </div>
+            </div>
+
+            <!-- Departure Time Filter -->
+            <div class="filter-group">
+              <h4 class="filter-group-title">出發時段</h4>
+              <div class="filter-pill-row" id="timeFilterGroup">
+                <button type="button" class="filter-chip is-active" data-time="all">不限</button>
+                <button type="button" class="filter-chip" data-time="morning">早班 00–11</button>
+                <button type="button" class="filter-chip" data-time="afternoon">午班 12–17</button>
+                <button type="button" class="filter-chip" data-time="evening">晚班 18–23</button>
+              </div>
+            </div>
+
+            <!-- Max Price Slider -->
+            <div class="filter-group">
+              <h4 class="filter-group-title">
+                <span>每人最高預算</span>
+                <span class="price-num" id="maxPriceDisplay">不限</span>
+              </h4>
+              <input type="range" class="sketch-range" id="maxPriceRange" min="3000" max="60000" step="1000" value="60000" aria-label="每人最高預算">
+              <div class="range-labels">
+                <span>NT$3,000</span>
+                <span id="maxPriceRangeLabel">NT$60,000+</span>
+              </div>
+            </div>
+
+            <!-- Airline Checkboxes -->
+            <div class="filter-group">
+              <h4 class="filter-group-title">航空公司（主力優先）</h4>
+              <div class="filter-options" id="airlineFilterList"></div>
+            </div>
+
+            <!-- Agency / Provider Checkboxes -->
+            <div class="filter-group">
+              <h4 class="filter-group-title">訂票通路／旅行社</h4>
+              <div class="filter-options" id="providerFilterList"></div>
+            </div>
+
+            <button type="button" class="sketch-btn sketch-btn--ghost" style="width: 100%;" id="resetFiltersBtn">
+              ↺ 重設所有篩選條件
+            </button>
+          </aside>
+
+          <!-- Flight Results Column -->
+          <section class="results-column" aria-label="航班比價結果">
+            <div class="results-toolbar">
+              <div class="results-count" id="resultsCount">載入航班資料中…</div>
+              <div class="sort-group" role="group" aria-label="排序方式">
+                <span class="sort-label">排序：</span>
+                <button type="button" class="sort-pill is-active" data-sort="price">最低價</button>
+                <button type="button" class="sort-pill" data-sort="duration">最快抵達</button>
+                <button type="button" class="sort-pill" data-sort="value">最佳 CP 值</button>
+              </div>
+            </div>
+
+            <div class="flight-list" id="flightList"></div>
+            <div class="load-more-wrap is-hidden" id="loadMoreWrap"></div>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== VIEW 2: TRAVEL AGENCY DEALS ==================== -->
+      <section id="viewDeals" class="deals-section is-hidden" role="tabpanel" aria-labelledby="tabBtnDeals">
+        <div class="section-heading-row">
+          <h2 class="section-title">🏷️ 台灣旅行社特價＆計畫票清倉情報</h2>
+          <span class="section-hint" id="dealsCountHint">整理自易遊網、雄獅、可樂、Trip.com 與航空官網公開活動</span>
+        </div>
+
+        <div class="deals-filter-bar">
+          <div class="deals-filter-group" id="dealRegionFilters" aria-label="地區篩選"></div>
+          <div class="deals-filter-group" id="dealProviderFilters" aria-label="旅行社篩選"></div>
+        </div>
+
+        <div class="deals-grid" id="dealsGrid"></div>
+      </section>
+
+      <!-- ==================== VIEW 3: SAVED FAVORITES ==================== -->
+      <section id="viewFavorites" class="is-hidden" role="tabpanel" aria-labelledby="tabBtnFavorites">
+        <div class="section-heading-row">
+          <h2 class="section-title">❤️ 我的收藏航班清單</h2>
+          <button type="button" class="sketch-btn sketch-btn--ghost sketch-btn--sm is-hidden" id="clearFavoritesBtn">清空全部收藏</button>
+        </div>
+        <div class="flight-list" id="favoritesList"></div>
+      </section>
+    </main>
+
+    <!-- Transparent Data Disclaimer Footer -->
+    <footer class="app-footer">
+      <div class="footer-top">
+        <h4 class="footer-title">📒 零費用架構與公開資料透明聲明</h4>
+        <div class="header-badges">
+          <span class="meta-pill meta-pill--mint">純靜態 HTML / CSS / JS・零 API 費用</span>
+          <span class="meta-pill" id="footerRetrievedAt">查核日期：2026-12-07</span>
+        </div>
+      </div>
+      <p class="footer-disclaimer" id="footerDisclaimer">
+        本網站採用零費用純前端架構，所有機票與旅行社特價資料皆來自公開網路查核之參考票價，點擊「前往核價 ↗」將直接導向航空公司或台灣旅行社官方網站，實際票價、稅金、行李額度與信用卡活動規範請以結帳當下官網公告為準。
+      </p>
+    </footer>
+  </div>
+
+  <!-- Floating Bottom Compare Tray -->
+  <div class="compare-tray" id="compareTray" role="region" aria-label="航班並排比較列" aria-live="polite">
+    <div class="compare-tray-items" id="compareTrayItems"></div>
+    <div class="compare-tray-actions">
+      <button type="button" class="sketch-btn sketch-btn--ghost sketch-btn--sm" id="clearCompareBtn">清空</button>
+      <button type="button" class="sketch-btn sketch-btn--accent sketch-btn--sm" id="openCompareModalBtn">開始並排比較</button>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Comparison Modal (Travel Notebook) -->
+  <div class="modal-overlay" id="compareModalOverlay" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle">
+    <div class="compare-notebook">
+      <div class="notebook-header">
+        <h3 class="notebook-title" id="compareModalTitle">📒 航班並排比較手帳</h3>
+        <button type="button" class="sketch-btn sketch-btn--ghost sketch-btn--sm" id="closeCompareModalBtn" aria-label="關閉並排比較視窗">關閉 ✕</button>
+      </div>
+      <div class="notebook-body" id="compareModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback Banner -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
+
+  <script src="./assets/illustrations.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+_site/
+qa/screenshot_*.png
+qa/downloaded_*.html
+.DS_Store

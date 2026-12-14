@@ -1,0 +1,110 @@
+name: Auto Update Flight Data & Deploy Pages
+
+on:
+  schedule:
+    # Daily at 09:00 Asia/Taipei (UTC+8) = 01:00 UTC
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      max_serpapi_routes:
+        description: '本次 SerpApi Google Flights 最多查詢航線數（預設 6，控制免費額度 250 次/月）'
+        required: false
+        default: '6'
+      force_roll_dates:
+        description: '是否強制將基準出發日順延至 30 天後'
+        required: false
+        type: boolean
+        default: false
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: flight-compare-pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Auto-update flight prices, agency deals & promo rules
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          DEALS_SHEET_CSV_URL: ${{ secrets.DEALS_SHEET_CSV_URL }}
+          PROMOS_SHEET_CSV_URL: ${{ secrets.PROMOS_SHEET_CSV_URL }}
+        run: |
+          ARGS="--max-serpapi-routes ${{ github.event.inputs.max_serpapi_routes || '6' }}"
+          if [ "${{ github.event.inputs.force_roll_dates || 'false' }}" = "true" ]; then
+            ARGS="$ARGS --force-roll-dates"
+          fi
+          python3 scripts/update_flights.py $ARGS
+
+      - name: Validate flight data & run unit tests
+        run: |
+          python3 scripts/validate_data.py
+          python3 scripts/test_update_flights.py
+          node --check app.js
+
+      - name: Rebuild standalone HTML & static export bundles
+        run: python3 build_export.py
+
+      - name: Commit updated flight data back to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ export/index.html export/README.txt export/tw-flight-compare-deploy.zip
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): auto-update flight prices & exports [skip ci]"
+            git push
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Prepare GitHub Pages static _site artifact
+        run: |
+          rm -rf _site
+          mkdir -p _site/assets _site/data _site/export
+          cp index.html app.js .nojekyll _site/
+          cp assets/styles.css assets/illustrations.js _site/assets/
+          cp data/flights_data.json _site/data/
+          cp export/index.html export/tw-flight-compare-deploy.zip _site/export/
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy-pages:
+    needs: update-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
