@@ -1,6 +1,6 @@
 {
   "meta": {
-    "retrievedAt": "2026-12-31",
+    "retrievedAt": "2027-01-01",
     "currency": "TWD",
     "directOnly": true,
     "origins": [
@@ -10,8 +10,8 @@
       "KHH"
     ],
     "disclaimer": "本頁收錄台灣四大國際機場（桃園、松山、台中、高雄）出發之 100% 真正不中停直飛航點（全球 81 航點・147 班直航，含日本全 31 座營運中直飛機場），票價為網路公開查詢匯整之含稅參考價（零付費 API），實際售價與機位請以各航空或旅行社官網為準。",
-    "lastCheckedAt": "2026-12-31T09:53:15+08:00",
-    "autoUpdateSource": "Travelpayouts v3 (20)"
+    "lastCheckedAt": "2027-01-01T09:58:42+08:00",
+    "autoUpdateSource": "Travelpayouts v3 (21)"
   },
   "airports": [
     {
@@ -1339,8 +1339,8 @@
       "checkedBaggageIncluded": false,
       "checkedBaggageKg": 0,
       "baggageAddonPrice": 1860,
-      "basePrice": 14250,
-      "priceLevel": "medium",
+      "basePrice": 17670,
+      "priceLevel": "high",
       "priceHistory": [
         14250,
         14250,
@@ -1348,47 +1348,47 @@
         14250,
         14250,
         14250,
-        14250
+        17670
       ],
       "offers": [
         {
           "provider": "Trip.com",
           "providerId": "trip",
           "providerType": "agency",
-          "price": 14250,
+          "price": 17670,
           "taxIncluded": true,
           "baggageAddon": 1860,
           "badge": "含稅最低",
           "promoNote": "下班直飛羽田省住宿",
           "sourceUrl": "https://tw.trip.com/flights/status-mm860/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 14430,
+          "price": 17850,
           "taxIncluded": true,
           "baggageAddon": 1860,
           "badge": "週三折300",
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-hnd",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-hnd",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "樂桃航空官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 14540,
+          "price": 17960,
           "taxIncluded": true,
           "baggageAddon": 1860,
           "badge": "含7kg手提",
           "promoNote": "開票預購託運來回NT$1,860",
           "sourceUrl": "https://www.flypeach.com/tw",
           "deepLink": "https://www.flypeach.com/tw",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -1823,8 +1823,8 @@
         7070,
         7070,
         7070,
-        7070,
         6030,
+        6680,
         6680
       ],
       "offers": [
@@ -1839,7 +1839,7 @@
           "promoNote": "單程低至$2,080起・85分直達",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-oka",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-oka",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "Trip.com",
@@ -1852,7 +1852,7 @@
           "promoNote": "玉山Wallet週五滿5千折500",
           "sourceUrl": "https://tw.trip.com/flights/status-it230/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "台灣虎航官網",
@@ -1865,7 +1865,7 @@
           "promoNote": "官網直購加購行李NT$1,900",
           "sourceUrl": "https://www.tigerairtw.com/zh-TW/",
           "deepLink": "https://www.tigerairtw.com/zh-TW/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
@@ -1878,7 +1878,7 @@
           "promoNote": "台灣本地刷卡免1.5%手續費",
           "sourceUrl": "https://www.colatour.com.tw/C10C_LCC/C10C_01_SearchEngine.aspx",
           "deepLink": "https://www.colatour.com.tw/C10C_LCC/C10C_01_SearchEngine.aspx",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -1902,56 +1902,56 @@
       "checkedBaggageIncluded": false,
       "checkedBaggageKg": 0,
       "baggageAddonPrice": 1860,
-      "basePrice": 6480,
-      "priceLevel": "high",
+      "basePrice": 5430,
+      "priceLevel": "low",
       "priceHistory": [
-        5980,
         5980,
         6480,
         4590,
         6480,
         6480,
-        6480
+        6480,
+        5430
       ],
       "offers": [
         {
           "provider": "Trip.com",
           "providerId": "trip",
           "providerType": "agency",
-          "price": 6480,
+          "price": 5430,
           "taxIncluded": true,
           "baggageAddon": 1860,
           "badge": "含稅最低",
           "promoNote": "下午悠閒出發免早起",
           "sourceUrl": "https://tw.trip.com/flights/status-mm924/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-29"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 6660,
+          "price": 5610,
           "taxIncluded": true,
           "baggageAddon": 1860,
           "badge": "週三折300",
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-oka",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-oka",
-          "verifiedDate": "2026-12-29"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "樂桃航空官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 6770,
+          "price": 5720,
           "taxIncluded": true,
           "baggageAddon": 1860,
           "badge": "含7kg手提",
           "promoNote": "開票預購託運來回NT$1,860",
           "sourceUrl": "https://www.flypeach.com/tw",
           "deepLink": "https://www.flypeach.com/tw",
-          "verifiedDate": "2026-12-29"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -2976,7 +2976,7 @@
         4240,
         4240,
         4240,
-        4240,
+        4430,
         4430
       ],
       "offers": [
@@ -2991,7 +2991,7 @@
           "promoNote": "2小時早去直飛濟州島",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-cju",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-cju",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "Trip.com",
@@ -3004,7 +3004,7 @@
           "promoNote": "玉山Wallet週五滿5千折500",
           "sourceUrl": "https://tw.trip.com/flights/status-it654/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "台灣虎航官網",
@@ -3017,7 +3017,7 @@
           "promoNote": "官網直購加購行李NT$1,900",
           "sourceUrl": "https://www.tigerairtw.com/zh-TW/",
           "deepLink": "https://www.tigerairtw.com/zh-TW/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
@@ -3030,7 +3030,7 @@
           "promoNote": "台灣本地刷卡免1.5%手續費",
           "sourceUrl": "https://www.colatour.com.tw/C10C_LCC/C10C_01_SearchEngine.aspx",
           "deepLink": "https://www.colatour.com.tw/C10C_LCC/C10C_01_SearchEngine.aspx",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -3127,56 +3127,56 @@
       "checkedBaggageIncluded": false,
       "checkedBaggageKg": 0,
       "baggageAddonPrice": 2370,
-      "basePrice": 4330,
+      "basePrice": 4440,
       "priceLevel": "medium",
       "priceHistory": [
         4310,
-        4310,
         4500,
         4500,
         4500,
         4500,
-        4330
+        4330,
+        4440
       ],
       "offers": [
         {
           "provider": "Trip.com",
           "providerId": "trip",
           "providerType": "agency",
-          "price": 4330,
+          "price": 4440,
           "taxIncluded": true,
           "baggageAddon": 2370,
           "badge": "含稅最低",
           "promoNote": "輕裝週末快閃香港最划算",
           "sourceUrl": "https://tw.trip.com/flights/status-uo111/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 4510,
+          "price": 4620,
           "taxIncluded": true,
           "baggageAddon": 2370,
           "badge": "週三折300",
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-hkg",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-hkg",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "香港快運官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 4620,
+          "price": 4730,
           "taxIncluded": true,
           "baggageAddon": 2370,
           "badge": "含7kg手提",
           "promoNote": "開票預購託運來回NT$2,370",
           "sourceUrl": "https://www.hkexpress.com/zh-tw/",
           "deepLink": "https://www.hkexpress.com/zh-tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -3200,69 +3200,69 @@
       "checkedBaggageIncluded": true,
       "checkedBaggageKg": 23,
       "baggageAddonPrice": 0,
-      "basePrice": 7380,
-      "priceLevel": "low",
+      "basePrice": 7690,
+      "priceLevel": "medium",
       "priceHistory": [
-        8490,
         8120,
         7820,
         7600,
         7380,
         7750,
-        7530
+        7530,
+        7690
       ],
       "offers": [
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 7380,
+          "price": 7690,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "含稅最低",
           "promoNote": "班次最密＋香港好禮三選一",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-hkg",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-hkg",
-          "verifiedDate": "2026-12-06"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "雄獅旅遊 Lion Travel",
           "providerId": "liontravel",
           "providerType": "agency",
-          "price": 7570,
+          "price": 7880,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "機票日折500",
           "promoNote": "雄獅機票日滿萬折500",
           "sourceUrl": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=HKG&DepCountry1=TW&ArrCountry1=CN",
           "deepLink": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=HKG&DepCountry1=TW&ArrCountry1=CN",
-          "verifiedDate": "2026-12-06"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "東南旅遊 Settour",
           "providerId": "settour",
           "providerType": "agency",
-          "price": 7690,
+          "price": 8000,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "週二折300",
           "promoNote": "週二機票日免綁卡折300",
           "sourceUrl": "https://flight.settour.com.tw/",
           "deepLink": "https://flight.settour.com.tw/",
-          "verifiedDate": "2026-12-06"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "國泰航空官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 7860,
+          "price": 8170,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "官網直購",
           "promoNote": "含23kg託運與機上餐食",
           "sourceUrl": "https://www.cathaypacific.com/cx/zh_TW.html",
           "deepLink": "https://www.cathaypacific.com/cx/zh_TW.html",
-          "verifiedDate": "2026-12-06"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -3458,56 +3458,56 @@
       "checkedBaggageIncluded": false,
       "checkedBaggageKg": 0,
       "baggageAddonPrice": 1900,
-      "basePrice": 10140,
-      "priceLevel": "high",
+      "basePrice": 8050,
+      "priceLevel": "medium",
       "priceHistory": [
         7500,
         7500,
         7500,
         7500,
-        7500,
         10140,
-        10140
+        10140,
+        8050
       ],
       "offers": [
         {
           "provider": "Trip.com",
           "providerId": "trip",
           "providerType": "agency",
-          "price": 10140,
+          "price": 8050,
           "taxIncluded": true,
           "baggageAddon": 1900,
           "badge": "含稅最低",
           "promoNote": "直飛蘇凡納布機場交通便利",
           "sourceUrl": "https://tw.trip.com/flights/status-vz563/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 10320,
+          "price": 8230,
           "taxIncluded": true,
           "baggageAddon": 1900,
           "badge": "週三折300",
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-bkk",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-bkk",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "泰越捷官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 10430,
+          "price": 8340,
           "taxIncluded": true,
           "baggageAddon": 1900,
           "badge": "含7kg手提",
           "promoNote": "開票預購託運來回NT$1,900",
           "sourceUrl": "https://tw.vietjetair.com/",
           "deepLink": "https://tw.vietjetair.com/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -3621,11 +3621,11 @@
       "priceLevel": "low",
       "priceHistory": [
         9470,
-        9470,
         9690,
         9690,
         9690,
         9690,
+        8230,
         8230
       ],
       "offers": [
@@ -3640,7 +3640,7 @@
           "promoNote": "泰亞航直飛廊曼加購行李低",
           "sourceUrl": "https://tw.trip.com/flights/status-fd231/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
@@ -3653,7 +3653,7 @@
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-dmk",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-dmk",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "AirAsia 官網",
@@ -3666,7 +3666,7 @@
           "promoNote": "開票預購託運來回NT$1,380",
           "sourceUrl": "https://www.airasia.com/zh/tw",
           "deepLink": "https://www.airasia.com/zh/tw",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -4206,8 +4206,8 @@
       "checkedBaggageIncluded": true,
       "checkedBaggageKg": 23,
       "baggageAddonPrice": 0,
-      "basePrice": 22900,
-      "priceLevel": "medium",
+      "basePrice": 14840,
+      "priceLevel": "low",
       "priceHistory": [
         22900,
         22900,
@@ -4215,60 +4215,60 @@
         22900,
         22900,
         22900,
-        22900
+        14840
       ],
       "offers": [
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 22900,
+          "price": 14840,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "含稅最低",
           "promoNote": "精品直飛中越峴港會安",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-dad",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-dad",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "雄獅旅遊 Lion Travel",
           "providerId": "liontravel",
           "providerType": "agency",
-          "price": 23090,
+          "price": 15030,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "機票日折500",
           "promoNote": "雄獅機票日滿萬折500",
           "sourceUrl": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=DAD&DepCountry1=TW&ArrCountry1=VN",
           "deepLink": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=DAD&DepCountry1=TW&ArrCountry1=VN",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "東南旅遊 Settour",
           "providerId": "settour",
           "providerType": "agency",
-          "price": 23210,
+          "price": 15150,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "週二折300",
           "promoNote": "週二機票日免綁卡折300",
           "sourceUrl": "https://flight.settour.com.tw/",
           "deepLink": "https://flight.settour.com.tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "星宇航空官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 23380,
+          "price": 15320,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "官網直購",
           "promoNote": "含23kg託運與機上餐食",
           "sourceUrl": "https://www.starlux-airlines.com/zh-TW",
           "deepLink": "https://www.starlux-airlines.com/zh-TW",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -4464,69 +4464,69 @@
       "checkedBaggageIncluded": true,
       "checkedBaggageKg": 23,
       "baggageAddonPrice": 0,
-      "basePrice": 16580,
-      "priceLevel": "high",
+      "basePrice": 11830,
+      "priceLevel": "low",
       "priceHistory": [
-        8940,
         8680,
         9110,
         8850,
         16580,
         16580,
-        16580
+        16580,
+        11830
       ],
       "offers": [
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 16580,
+          "price": 11830,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "含稅最低",
           "promoNote": "早班直飛菲律賓海島宿霧",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-ceb",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-ceb",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "雄獅旅遊 Lion Travel",
           "providerId": "liontravel",
           "providerType": "agency",
-          "price": 16770,
+          "price": 12020,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "機票日折500",
           "promoNote": "雄獅機票日滿萬折500",
           "sourceUrl": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=CEB&DepCountry1=TW&ArrCountry1=PH",
           "deepLink": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=CEB&DepCountry1=TW&ArrCountry1=PH",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "東南旅遊 Settour",
           "providerId": "settour",
           "providerType": "agency",
-          "price": 16890,
+          "price": 12140,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "週二折300",
           "promoNote": "週二機票日免綁卡折300",
           "sourceUrl": "https://flight.settour.com.tw/",
           "deepLink": "https://flight.settour.com.tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "星宇航空官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 17060,
+          "price": 12310,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "官網直購",
           "promoNote": "含23kg託運與機上餐食",
           "sourceUrl": "https://www.starlux-airlines.com/zh-TW",
           "deepLink": "https://www.starlux-airlines.com/zh-TW",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -4553,7 +4553,7 @@
       "basePrice": 10790,
       "priceLevel": "medium",
       "priceHistory": [
-        11890,
+        10790,
         10790,
         10790,
         10790,
@@ -4573,7 +4573,7 @@
           "promoNote": "直飛東馬沙巴亞庇看夕陽",
           "sourceUrl": "https://tw.trip.com/flights/status-ak1511/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
@@ -4586,7 +4586,7 @@
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-bki",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-bki",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "AirAsia 官網",
@@ -4599,7 +4599,7 @@
           "promoNote": "開票預購託運來回NT$1,900",
           "sourceUrl": "https://www.airasia.com/zh/tw",
           "deepLink": "https://www.airasia.com/zh/tw",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -4626,12 +4626,12 @@
       "basePrice": 21800,
       "priceLevel": "high",
       "priceHistory": [
-        20150,
         15750,
         15750,
         15750,
         20150,
         20150,
+        21800,
         21800
       ],
       "offers": [
@@ -4646,7 +4646,7 @@
           "promoNote": "市區松山直飛羽田省2小時車程",
           "sourceUrl": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=TYO&DepCountry1=TW&ArrCountry1=JP",
           "deepLink": "https://flight.liontravel.com/search?DepCity1=TPE&ArrCity1=TYO&DepCountry1=TW&ArrCountry1=JP",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
@@ -4659,7 +4659,7 @@
           "promoNote": "兆豐萬事達卡滿萬折800",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tsa-hnd",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tsa-hnd",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
@@ -4672,7 +4672,7 @@
           "promoNote": "17瘋搶日享1.7%折扣",
           "sourceUrl": "https://flight.colatour.com.tw/",
           "deepLink": "https://flight.colatour.com.tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "長榮航空官網",
@@ -4685,7 +4685,7 @@
           "promoNote": "含23kg託運與熱餐",
           "sourceUrl": "https://www.evaair.com/zh-tw/index.html",
           "deepLink": "https://www.evaair.com/zh-tw/index.html",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -4795,56 +4795,56 @@
       "checkedBaggageIncluded": false,
       "checkedBaggageKg": 0,
       "baggageAddonPrice": 3000,
-      "basePrice": 13900,
+      "basePrice": 26470,
       "priceLevel": "high",
       "priceHistory": [
-        11180,
         11290,
         11290,
         11290,
         11290,
         11290,
-        13900
+        13900,
+        26470
       ],
       "offers": [
         {
           "provider": "Trip.com",
           "providerId": "trip",
           "providerType": "agency",
-          "price": 13900,
+          "price": 26470,
           "taxIncluded": true,
           "baggageAddon": 3000,
           "badge": "含稅最低",
           "promoNote": "松山直飛金浦直達弘大免塞車",
           "sourceUrl": "https://tw.trip.com/flights/status-tw668/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-28"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 14080,
+          "price": 26650,
           "taxIncluded": true,
           "baggageAddon": 3000,
           "badge": "週三折300",
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tsa-gmp",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tsa-gmp",
-          "verifiedDate": "2026-12-28"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "德威航空官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 14190,
+          "price": 26760,
           "taxIncluded": true,
           "baggageAddon": 3000,
           "badge": "含10kg手提",
           "promoNote": "開票預購託運來回NT$3,000",
           "sourceUrl": "https://www.twayair.com/app/main",
           "deepLink": "https://www.twayair.com/app/main",
-          "verifiedDate": "2026-12-28"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -5048,7 +5048,7 @@
         6260,
         6260,
         6260,
-        6260,
+        7590,
         7590
       ],
       "offers": [
@@ -5063,7 +5063,7 @@
           "promoNote": "台中早去直飛沖繩免北上桃園",
           "sourceUrl": "https://www.eztravel.com.tw/taichung/",
           "deepLink": "https://www.eztravel.com.tw/taichung/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "Trip.com",
@@ -5076,7 +5076,7 @@
           "promoNote": "玉山Wallet週五滿5千折500",
           "sourceUrl": "https://tw.trip.com/flights/status-it792/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "台灣虎航官網",
@@ -5089,7 +5089,7 @@
           "promoNote": "官網直購加購行李NT$1,900",
           "sourceUrl": "https://www.tigerairtw.com/zh-TW/",
           "deepLink": "https://www.tigerairtw.com/zh-TW/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
@@ -5102,7 +5102,7 @@
           "promoNote": "台灣本地刷卡免1.5%手續費",
           "sourceUrl": "https://txg.colatour.com.tw/",
           "deepLink": "https://txg.colatour.com.tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -5130,9 +5130,9 @@
       "priceLevel": "medium",
       "priceHistory": [
         7880,
-        7880,
         8020,
         8020,
+        7960,
         7960,
         7960,
         7960
@@ -5149,7 +5149,7 @@
           "promoNote": "星宇官網實測台中沖繩起價",
           "sourceUrl": "https://www.starlux-airlines.com/flights/zh-tw/flights-from-taichung-to-okinawa",
           "deepLink": "https://www.starlux-airlines.com/flights/zh-tw/flights-from-taichung",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
@@ -5162,7 +5162,7 @@
           "promoNote": "週三狂歡日／兆豐卡適用",
           "sourceUrl": "https://www.eztravel.com.tw/taichung/",
           "deepLink": "https://www.eztravel.com.tw/taichung/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "雄獅旅遊 Lion Travel",
@@ -5175,7 +5175,7 @@
           "promoNote": "星宇航空合作優惠專區",
           "sourceUrl": "https://flight.liontravel.com/search?DepCity1=RMQ&ArrCity1=OKA&DepCountry1=TW&ArrCountry1=JP",
           "deepLink": "https://flight.liontravel.com/search?DepCity1=RMQ&ArrCity1=OKA&DepCountry1=TW&ArrCountry1=JP",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "東南旅遊 Settour",
@@ -5188,7 +5188,7 @@
           "promoNote": "週二機票日免綁卡折300",
           "sourceUrl": "https://flight.settour.com.tw/",
           "deepLink": "https://flight.settour.com.tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -5791,11 +5791,11 @@
       "basePrice": 9040,
       "priceLevel": "high",
       "priceHistory": [
-        6240,
         6070,
         5890,
         6180,
         6010,
+        9040,
         9040,
         9040
       ],
@@ -5811,7 +5811,7 @@
           "promoNote": "台中直飛越南胡志明市超值",
           "sourceUrl": "https://tw.trip.com/flights/status-vj853/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
@@ -5824,7 +5824,7 @@
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://www.eztravel.com.tw/taichung/",
           "deepLink": "https://www.eztravel.com.tw/taichung/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "越捷航空官網",
@@ -5837,7 +5837,7 @@
           "promoNote": "開票預購託運來回NT$2,480",
           "sourceUrl": "https://www.vietjetair.com/zh-TW/",
           "deepLink": "https://www.vietjetair.com/zh-TW/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -5866,7 +5866,7 @@
       "priceHistory": [
         12780,
         12780,
-        12780,
+        13030,
         13030,
         13030,
         13030,
@@ -5884,7 +5884,7 @@
           "promoNote": "高雄早班直飛東京含10kg手提",
           "sourceUrl": "https://www.eztravel.com.tw/kaohsiung/flight/",
           "deepLink": "https://www.eztravel.com.tw/kaohsiung/flight/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "Trip.com",
@@ -5897,7 +5897,7 @@
           "promoNote": "玉山Wallet週五滿5千折500",
           "sourceUrl": "https://tw.trip.com/flights/status-it280/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "台灣虎航官網",
@@ -5910,7 +5910,7 @@
           "promoNote": "官網直購加購行李NT$1,900",
           "sourceUrl": "https://www.tigerairtw.com/zh-TW/",
           "deepLink": "https://www.tigerairtw.com/zh-TW/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
@@ -5923,7 +5923,7 @@
           "promoNote": "台灣本地刷卡免1.5%手續費",
           "sourceUrl": "https://www.colatour.com.tw/C10C_LCC/C10C_01_SearchEngine.aspx",
           "deepLink": "https://www.colatour.com.tw/C10C_LCC/C10C_01_SearchEngine.aspx",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -7013,8 +7013,8 @@
       "checkedBaggageIncluded": true,
       "checkedBaggageKg": 23,
       "baggageAddonPrice": 0,
-      "basePrice": 7140,
-      "priceLevel": "medium",
+      "basePrice": 7590,
+      "priceLevel": "high",
       "priceHistory": [
         7140,
         7140,
@@ -7022,60 +7022,60 @@
         7140,
         7140,
         7140,
-        7140
+        7590
       ],
       "offers": [
         {
           "provider": "雄獅旅遊 Lion Travel",
           "providerId": "liontravel",
           "providerType": "agency",
-          "price": 7140,
+          "price": 7590,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "含稅最低",
           "promoNote": "長榮高雄每日直飛澳門",
           "sourceUrl": "https://flight.liontravel.com/search?DepCity1=KHH&ArrCity1=MFM&DepCountry1=TW&ArrCountry1=CN",
           "deepLink": "https://flight.liontravel.com/search?DepCity1=KHH&ArrCity1=MFM&DepCountry1=TW&ArrCountry1=CN",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
           "providerId": "eztravel",
           "providerType": "agency",
-          "price": 7310,
+          "price": 7760,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "兆豐折800",
           "promoNote": "兆豐萬事達卡滿萬折800",
           "sourceUrl": "https://www.eztravel.com.tw/kaohsiung/flight/",
           "deepLink": "https://www.eztravel.com.tw/kaohsiung/flight/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
           "providerId": "colatour",
           "providerType": "agency",
-          "price": 7430,
+          "price": 7880,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "17號折1.7%",
           "promoNote": "17瘋搶日享1.7%折扣",
           "sourceUrl": "https://flight.colatour.com.tw/",
           "deepLink": "https://flight.colatour.com.tw/",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "長榮航空官網",
           "providerId": "airline",
           "providerType": "airline",
-          "price": 7600,
+          "price": 8050,
           "taxIncluded": true,
           "baggageAddon": 0,
           "badge": "官網直購",
           "promoNote": "含23kg託運與熱餐",
           "sourceUrl": "https://www.evaair.com/zh-tw/index.html",
           "deepLink": "https://www.evaair.com/zh-tw/index.html",
-          "verifiedDate": "2026-12-20"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -7365,7 +7365,7 @@
         13880,
         13880,
         13880,
-        13880,
+        13040,
         13040
       ],
       "offers": [
@@ -7380,7 +7380,7 @@
           "promoNote": "亞航高雄每日直飛吉隆坡",
           "sourceUrl": "https://tw.trip.com/flights/status-ak171/",
           "deepLink": "https://tw.trip.com/flights/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
@@ -7393,7 +7393,7 @@
           "promoNote": "週三狂歡日滿5千折300適用",
           "sourceUrl": "https://www.eztravel.com.tw/kaohsiung/flight/",
           "deepLink": "https://www.eztravel.com.tw/kaohsiung/flight/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "AirAsia 官網",
@@ -7406,7 +7406,7 @@
           "promoNote": "開票預購託運來回NT$1,900",
           "sourceUrl": "https://www.airasia.com/zh/tw",
           "deepLink": "https://www.airasia.com/zh/tw",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ]
     },
@@ -9542,11 +9542,11 @@
       "basePrice": 39050,
       "priceLevel": "low",
       "priceHistory": [
-        38190,
         37250,
         37624,
         46990,
         46990,
+        39050,
         39050,
         39050
       ],
@@ -9562,7 +9562,7 @@
           "promoNote": "華航官網實測 TWD 37,624 起・唯一台北不中停直飛倫敦",
           "sourceUrl": "https://flights.china-airlines.com/en-tw/flights-from-taipei-to-london",
           "deepLink": "https://flights.china-airlines.com/en-tw/flights-from-taipei-to-london",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "易遊網 ezTravel",
@@ -9575,7 +9575,7 @@
           "promoNote": "週三狂歡日折300・兆豐卡折800適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-lhr",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-lhr",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
@@ -9588,7 +9588,7 @@
           "promoNote": "17瘋搶日1.7% OFF・免海外刷卡手續費",
           "sourceUrl": "https://www.colatour.com.tw/webDM/airticket/promotion/holidays/sale.html",
           "deepLink": "https://www.colatour.com.tw/webDM/airticket/promotion/holidays/sale.html",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "東南旅遊 Settour",
@@ -9601,7 +9601,7 @@
           "promoNote": "週二機票日傳統航空現折300",
           "sourceUrl": "https://flight.settour.com.tw/",
           "deepLink": "https://flight.settour.com.tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ],
       "flightNumber": "CI81"
@@ -10424,7 +10424,7 @@
       "priceHistory": [
         37090,
         37090,
-        37090,
+        38540,
         38540,
         38540,
         38540,
@@ -10442,7 +10442,7 @@
           "promoNote": "週三狂歡日折300・兆豐卡折800適用",
           "sourceUrl": "https://flight.eztravel.com.tw/tickets-tpe-prg",
           "deepLink": "https://flight.eztravel.com.tw/tickets-tpe-prg",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "可樂旅遊 Cola Tour",
@@ -10455,7 +10455,7 @@
           "promoNote": "17瘋搶日1.7% OFF・免海外刷卡手續費",
           "sourceUrl": "https://www.colatour.com.tw/webDM/airticket/promotion/holidays/sale.html",
           "deepLink": "https://www.colatour.com.tw/webDM/airticket/promotion/holidays/sale.html",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "中華航空官網",
@@ -10468,7 +10468,7 @@
           "promoNote": "華航A350直飛布拉格・暢遊中歐",
           "sourceUrl": "https://flights.china-airlines.com/en-tw/flights-from-taipei-to-prague",
           "deepLink": "https://flights.china-airlines.com/en-tw/flights-from-taipei-to-prague",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         },
         {
           "provider": "東南旅遊 Settour",
@@ -10481,7 +10481,7 @@
           "promoNote": "週二機票日傳統航空現折300",
           "sourceUrl": "https://flight.settour.com.tw/",
           "deepLink": "https://flight.settour.com.tw/",
-          "verifiedDate": "2026-12-31"
+          "verifiedDate": "2027-01-01"
         }
       ],
       "flightNumber": "CI67"
@@ -13706,7 +13706,7 @@
       {
         "date": "2027-01-13",
         "weekday": "三",
-        "minPrice": 7110,
+        "minPrice": 4870,
         "tag": "超值"
       },
       {
@@ -13894,7 +13894,7 @@
       {
         "date": "2027-01-15",
         "weekday": "五",
-        "minPrice": 7140,
+        "minPrice": 7590,
         "tag": "推薦"
       },
       {
@@ -13964,13 +13964,13 @@
       {
         "date": "2027-01-12",
         "weekday": "二",
-        "minPrice": 10980,
+        "minPrice": 11000,
         "tag": "超值"
       },
       {
         "date": "2027-01-13",
         "weekday": "三",
-        "minPrice": 12540,
+        "minPrice": 11170,
         "tag": "超值"
       },
       {
@@ -14492,13 +14492,13 @@
       {
         "date": "2027-01-12",
         "weekday": "二",
-        "minPrice": 11040,
+        "minPrice": 10770,
         "tag": "超值"
       },
       {
         "date": "2027-01-13",
         "weekday": "三",
-        "minPrice": 11230,
+        "minPrice": 11270,
         "tag": "超值"
       },
       {
@@ -14516,7 +14516,7 @@
       {
         "date": "2027-01-16",
         "weekday": "六",
-        "minPrice": 11240,
+        "minPrice": 10970,
         "tag": "熱門"
       },
       {
@@ -14730,7 +14730,7 @@
       {
         "date": "2027-01-15",
         "weekday": "五",
-        "minPrice": 10105,
+        "minPrice": 8050,
         "tag": "推薦"
       },
       {
@@ -14774,19 +14774,19 @@
       {
         "date": "2027-01-15",
         "weekday": "五",
-        "minPrice": 16580,
+        "minPrice": 11830,
         "tag": "推薦"
       },
       {
         "date": "2027-01-16",
         "weekday": "六",
-        "minPrice": 10240,
+        "minPrice": 15340,
         "tag": "熱門"
       },
       {
         "date": "2027-01-17",
         "weekday": "日",
-        "minPrice": 9630,
+        "minPrice": 11830,
         "tag": "普通"
       },
       {
@@ -14950,7 +14950,7 @@
       {
         "date": "2027-01-15",
         "weekday": "五",
-        "minPrice": 22900,
+        "minPrice": 14840,
         "tag": "推薦"
       },
       {
@@ -14962,7 +14962,7 @@
       {
         "date": "2027-01-17",
         "weekday": "日",
-        "minPrice": 10970,
+        "minPrice": 14840,
         "tag": "普通"
       },
       {
@@ -15208,13 +15208,13 @@
       {
         "date": "2027-01-14",
         "weekday": "四",
-        "minPrice": 4330,
+        "minPrice": 4440,
         "tag": "便宜"
       },
       {
         "date": "2027-01-15",
         "weekday": "五",
-        "minPrice": 4330,
+        "minPrice": 4440,
         "tag": "推薦"
       },
       {
@@ -15258,7 +15258,7 @@
       {
         "date": "2027-01-15",
         "weekday": "五",
-        "minPrice": 14250,
+        "minPrice": 17670,
         "tag": "推薦"
       },
       {
@@ -15340,7 +15340,7 @@
       {
         "date": "2027-01-14",
         "weekday": "四",
-        "minPrice": 7020,
+        "minPrice": 9260,
         "tag": "便宜"
       },
       {
@@ -15680,7 +15680,7 @@
       {
         "date": "2027-01-12",
         "weekday": "二",
-        "minPrice": 6390,
+        "minPrice": 5430,
         "tag": "超值"
       },
       {
@@ -15698,7 +15698,7 @@
       {
         "date": "2027-01-15",
         "weekday": "五",
-        "minPrice": 6480,
+        "minPrice": 5430,
         "tag": "推薦"
       },
       {
